@@ -19,3 +19,15 @@ def my_function():
 
 
 
+
+
+class employee:
+    def smartrole(self):
+        print("this employee is smart")
+class devoloper(employee):
+    def coding(self):
+        print("this developer is coding")
+
+d1 = devoloper()
+d1.smartrole()        
+d1.coding()

@@ -171,3 +171,22 @@ class Child(Father, Mother):
 child = Child("John", "Jane")
 child.display_father()
 child.display_mother()
+
+
+#Write a program that counts the frequency of each unique word inside a text sentence.
+sentence = input("Enter a sentence: ")
+
+words = sentence.lower().split()
+
+frequency = {}
+
+for word in words:
+    if word in frequency:
+        frequency[word] += 1
+    else:
+        frequency[word] = 1
+
+print("Word frequencies:")
+
+for word, count in frequency.items():
+    print(word, ":", count)

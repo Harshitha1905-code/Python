@@ -1,8 +1,8 @@
 m=("apple","banana","cherry")
-print(type(m))
+print(type(m))#type method is ued to respond the data type
 
 thistuple=tuple(("apple","banana","cherry"))
-print(thistuple)
+print(thistuple)#using tuple constructor also we can print the tuple by using double round brackets
 
 t=("apple","banana","cherry")
 print(t[-2])#prints the last second word

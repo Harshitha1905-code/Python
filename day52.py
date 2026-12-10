@@ -19,3 +19,6 @@ for i in range(len(arr)):
         count += 1
 
 print(count)   
+
+
+
