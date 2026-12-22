@@ -190,3 +190,14 @@ print("Word frequencies:")
 
 for word, count in frequency.items():
     print(word, ":", count)
+
+
+
+
+
+
+
+
+
+
+
